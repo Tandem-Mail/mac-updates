@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"><channel><title>Tandem</title><item>
+<title>Tandem 0.1.1 (9)</title>
+<pubDate>Thu, 31 Dec 2026 01:19:41 +0000</pubDate>
+<sparkle:version>9</sparkle:version>
+<sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<enclosure url="https://raw.githubusercontent.com/Tandem-Mail/mac-updates/main/Tandem-9.zip" type="application/octet-stream" sparkle:edSignature="fFBlLlKsb2oV8+JktaT7fL9M9WHkoB8Is1x3IIoNh/+pQM5UoAyO+IyaFy9FfbbId083yvbBjVlqi/SDy7sUDw==" length="2255005" />
+</item></channel></rss>
