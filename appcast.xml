@@ -1,9 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"><channel><title>Tandem</title><item>
-<title>Tandem 0.1.13 (102)</title>
-<pubDate>Sat, 02 Jan 2027 15:16:25 +0000</pubDate>
-<sparkle:version>102</sparkle:version>
-<sparkle:shortVersionString>0.1.13</sparkle:shortVersionString>
+<title>Tandem 0.1.14 (113)</title>
+<pubDate>Sat, 02 Jan 2027 18:59:10 +0000</pubDate>
+<description><![CDATA[<h3>New</h3>
+<ul>
+<li>What's New: Settings shows what changed in each release, and after an update a small message offers to show it.</li>
+<li>TestFlight builds list what to try, taken from these notes.</li>
+<li>Unread emails are highlighted with a light blue row in the email list. Settings, Appearance lets you switch back to the blue dot.</li>
+<li>Each account can keep the last year, the last 3 years or all of its mail on a device. The iPhone keeps the last year by default, so big accounts finish in hours instead of days. Older mail still shows up when you search or scroll back.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Very large Gmail accounts carry on downloading from where they stopped after an update or restart, instead of listing the whole mailbox again first.</li>
+<li>The download bar always shows progress for the whole mailbox, so it never looks like it started over.</li>
+<li>An account that finished downloading doesn't list its whole mailbox again at every launch.</li>
+<li>Pictures in emails that still use older, non-secure links now load when Load pictures automatically is on.</li>
+<li>Small pictures in emails, like the checkmark in American Express receipts, keep their shape instead of stretching across the screen.</li>
+</ul>]]></description><sparkle:version>113</sparkle:version>
+<sparkle:shortVersionString>0.1.14</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-<enclosure url="https://raw.githubusercontent.com/Tandem-Mail/mac-updates/main/Tandem-102.zip" type="application/octet-stream" sparkle:edSignature="6Fs045xeP85oaxg1Mv65fjaKj1EPM6auGOtKJJybeo6IjpdtR2SWdpR434DAhvB9BSAksN886gZzIucDJCGhCg==" length="2892891" />
+<enclosure url="https://raw.githubusercontent.com/Tandem-Mail/mac-updates/main/Tandem-113.zip" type="application/octet-stream" sparkle:edSignature="JEvAAvaF9uZSpH8GrDbulXXWiqDA6Z1sEjCajRuOnJHkD1+78fb/SHjg7ff3rR+7CVDO0dKGWx5Hvimur2TvCQ==" length="2962042" />
 </item></channel></rss>
