@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"><channel><title>Tandem</title><item>
-<title>Tandem 0.1.12 (93)</title>
-<pubDate>Sat, 02 Jan 2027 01:09:58 +0000</pubDate>
-<sparkle:version>93</sparkle:version>
-<sparkle:shortVersionString>0.1.12</sparkle:shortVersionString>
+<title>Tandem 0.1.13 (102)</title>
+<pubDate>Sat, 02 Jan 2027 15:16:25 +0000</pubDate>
+<sparkle:version>102</sparkle:version>
+<sparkle:shortVersionString>0.1.13</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-<enclosure url="https://raw.githubusercontent.com/Tandem-Mail/mac-updates/main/Tandem-93.zip" type="application/octet-stream" sparkle:edSignature="fF9QGuKwHsqQ3QnVpZ4d5R2abQRYc45ie7boEnKHFGOPD4pajP3HLsBIbSqA1CXvoPpaPKQUGo/vCHAd14HkAQ==" length="2785505" />
+<enclosure url="https://raw.githubusercontent.com/Tandem-Mail/mac-updates/main/Tandem-102.zip" type="application/octet-stream" sparkle:edSignature="6Fs045xeP85oaxg1Mv65fjaKj1EPM6auGOtKJJybeo6IjpdtR2SWdpR434DAhvB9BSAksN886gZzIucDJCGhCg==" length="2892891" />
 </item></channel></rss>
